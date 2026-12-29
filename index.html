@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELORA – Where Luxury Meets Tranquillity | Five-Star Resort &amp; Sanctuary</title>
+  <meta name="description" content="Escape the ordinary at VELORA — a five-star luxury hotel and tropical sanctuary featuring private pool villas, oceanfront suites, fine dining, holistic spa rituals, and curated coastal experiences.">
+
+  <!-- Google Fonts: Playfair Display & Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Custom Design System -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page-prefix="">
+
+  <!-- =====================================================================
+       1. Transparent Navigation Bar
+       ===================================================================== -->
+  <header class="velora-navbar">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="velora-brand" aria-label="VELORA Home">
+        <span class="velora-crest">V</span>
+        <span class="velora-brand-text">
+          <span class="velora-brand-name">VELORA</span>
+          <span class="velora-brand-sub">Luxury Sanctuary</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="velora-nav-links">
+          <li><a href="index.html" class="velora-nav-link active">Home</a></li>
+          <li><a href="html/about.html" class="velora-nav-link">About</a></li>
+          <li><a href="html/rooms.html" class="velora-nav-link">Rooms</a></li>
+          <li><a href="html/dining.html" class="velora-nav-link">Dining</a></li>
+          <li><a href="html/experiences.html" class="velora-nav-link">Experiences</a></li>
+          <li><a href="html/gallery.html" class="velora-nav-link">Gallery</a></li>
+          <li><a href="html/contact.html" class="velora-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="btn-luxury btn-luxury-gold velora-nav-cta velora-nav-desktop-cta" data-open-booking>
+          Book Stay
+        </button>
+        <button type="button" class="velora-toggler" data-bs-toggle="offcanvas" data-bs-target="#veloraMobileNav" aria-controls="veloraMobileNav" aria-label="Open navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="offcanvas offcanvas-end velora-mobile-menu" tabindex="-1" id="veloraMobileNav" aria-labelledby="veloraMobileNavLabel">
+    <div class="offcanvas-header">
+      <a href="index.html" class="velora-brand" id="veloraMobileNavLabel">
+        <span class="velora-crest">V</span>
+        <span class="velora-brand-text">
+          <span class="velora-brand-name">VELORA</span>
+          <span class="velora-brand-sub">Where Luxury Meets Tranquillity</span>
+        </span>
+      </a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <ul class="velora-mobile-nav">
+        <li><a href="index.html" class="active">Home <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/about.html">About <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/rooms.html">Rooms &amp; Suites <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/dining.html">Dining <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/experiences.html">Experiences <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/gallery.html">Gallery <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="html/contact.html">Contact <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+      </ul>
+      <div class="pt-4 mt-4 border-top border-secondary border-opacity-25">
+        <button type="button" class="btn-luxury btn-luxury-gold w-100 mb-3" data-open-booking data-bs-dismiss="offcanvas">Book Your Stay</button>
+        <p class="small mb-1 text-light-soft"><i class="fa-solid fa-phone text-gold me-2"></i>+62 361 555 0194</p>
+        <p class="small mb-0 text-light-soft"><i class="fa-regular fa-envelope text-gold me-2"></i>concierge@veloraresort.com</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         2, 3 & 4. Full-Screen Cinematic Hero Section
+         =================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="hero-media">
+        <img src="images/hero-resort.jpg" alt="VELORA luxury tropical resort infinity pool overlooking emerald hills at golden hour">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-eyebrow" data-aos="fade-down" data-aos-duration="900">
+          VELORA &middot; Where Luxury Meets Tranquillity
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="120" data-aos-duration="1000">
+          Escape the Ordinary.<br>Experience <em>Exceptional</em> Luxury.
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="260" data-aos-duration="950">
+          A secluded five-star sanctuary carved into twelve acres of emerald coastal reserve, where timeless architecture meets unhurried stillness.
+        </p>
+        <div class="hero-actions" data-aos="fade-up" data-aos-delay="380" data-aos-duration="900">
+          <a href="#rooms" class="btn-luxury btn-luxury-outline">
+            Explore Our Stay
+          </a>
+          <button type="button" class="btn-luxury btn-luxury-gold" data-open-booking>
+            Book Your Stay <i class="fa-solid fa-arrow-right ms-1"></i>
+          </button>
+        </div>
+      </div>
+
+      <a href="#reservation" class="hero-scroll-indicator" aria-label="Scroll to reservation search">
+        <span>Discover</span>
+        <span class="hero-scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         5. Elegant Reservation Search Panel
+         =================================================================== -->
+    <section class="reservation-bar-wrapper" id="reservation">
+      <div class="container">
+        <form id="reservationSearchForm" class="reservation-bar" data-aos="fade-up" data-aos-duration="800">
+          <div class="row g-3 align-items-center">
+            <div class="col-md-6 col-xl-2">
+              <div class="res-field">
+                <label class="res-label" for="resCheckIn"><i class="fa-regular fa-calendar"></i> Check-In</label>
+                <input type="date" id="resCheckIn" name="checkIn" class="res-input" required>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-2">
+              <div class="res-field">
+                <label class="res-label" for="resCheckOut"><i class="fa-regular fa-calendar-check"></i> Check-Out</label>
+                <input type="date" id="resCheckOut" name="checkOut" class="res-input" required>
+              </div>
+            </div>
+            <div class="col-6 col-xl-1">
+              <div class="res-field">
+                <label class="res-label" for="resAdults"><i class="fa-regular fa-user"></i> Adults</label>
+                <select id="resAdults" name="adults" class="res-select">
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-6 col-xl-1">
+              <div class="res-field">
+                <label class="res-label" for="resChildren"><i class="fa-solid fa-child-reaching"></i> Kids</label>
+                <select id="resChildren" name="children" class="res-select">
+                  <option value="0" selected>0</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-md-8 col-xl-4">
+              <div class="res-field no-border">
+                <label class="res-label" for="resRoom"><i class="fa-solid fa-key"></i> Villa / Suite Selection</label>
+                <select id="resRoom" name="roomId" class="res-select"></select>
+              </div>
+            </div>
+            <div class="col-md-4 col-xl-2 d-grid">
+              <button type="submit" class="btn-luxury btn-luxury-forest py-3">
+                Check Availability
+              </button>
+            </div>
+          </div>
+          <div class="res-meta" id="resNightsSummary">
+            <span>Select dates to estimate your private sanctuary stay.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. About the Resort Section
+         =================================================================== -->
+    <section class="section-pad bg-ivory-soft" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="about-media-stack">
+              <img src="images/about-resort.jpg" alt="VELORA courtyard reflecting pool framed by teak pavilions and lush greenery" class="about-img-main">
+              <img src="images/about-lobby.jpg" alt="VELORA open-air luxury lobby lounge in travertine and ivory linen" class="about-img-inset">
+              <div class="about-badge-card">
+                <div class="num">24</div>
+                <div class="label">Private Architectural Villas &amp; Suites</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+            <span class="eyebrow">The Sanctuary</span>
+            <h2 class="section-title">A Haven Crafted for <em>Quiet</em> Indulgence</h2>
+            <div class="gold-divider-left"></div>
+            <p class="mb-3" style="font-size:1.03rem;">
+              Hidden between misty tropical ridge and tranquil coastal waters, <strong>VELORA</strong> invites discerning travellers into a rhythm guided by birdsong, warm lantern light, and intuitive five-star care.
+            </p>
+            <p class="text-muted-soft mb-4">
+              Every pavilion has been shaped from reclaimed island teak, honed champagne travertine, and breathable ivory linens—honouring the deep-emerald landscape rather than competing with it. Whether arriving for a restorative solo retreat or a private coastal celebration, time slows effortlessly the moment you cross our reflecting court.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 align-items-center">
+              <a href="html/about.html" class="btn-luxury btn-luxury-outline-dark">Discover Our Story</a>
+              <a href="html/experiences.html" class="link-editorial">Explore Wellness <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="stat-grid">
+              <div class="stat-item">
+                <div class="stat-num">12 Acres</div>
+                <div class="stat-label">Emerald Reserve</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">5.0 ★</div>
+                <div class="stat-label">Guest Rating</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">24/7</div>
+                <div class="stat-label">Butler Service</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. Featured Rooms & Suites (with category filter + modal popup)
+         =================================================================== -->
+    <section class="section-pad bg-ivory" id="rooms">
+      <div class="container">
+        <div class="text-center mx-auto mb-4" style="max-width:680px;" data-aos="fade-up">
+          <span class="eyebrow eyebrow-center">Accommodations</span>
+          <h2 class="section-title">Featured <em>Rooms &amp; Suites</em></h2>
+          <p class="section-lead mx-auto">
+            Each private villa, suite, and residence balances generous architectural volume with seamless garden or ocean horizons.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter rooms by category" data-aos="fade-up" data-aos-delay="80">
+          <button type="button" class="filter-btn active" data-room-filter="All">All Sanctuaries</button>
+          <button type="button" class="filter-btn" data-room-filter="Villas">Villas</button>
+          <button type="button" class="filter-btn" data-room-filter="Suites">Suites</button>
+          <button type="button" class="filter-btn" data-room-filter="Residences">Residences</button>
+          <button type="button" class="filter-btn" data-room-filter="Pavilions">Pavilions</button>
+        </div>
+
+        <div class="row g-4" id="roomsGrid" data-limit="6"></div>
+
+        <div class="text-center mt-5" data-aos="fade-up">
+          <a href="html/rooms.html" class="btn-luxury btn-luxury-outline-dark">
+            Compare All Accommodations <i class="fa-solid fa-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. Dining Experiences Section
+         =================================================================== -->
+    <section class="section-pad bg-white-pure" id="dining">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-7" data-aos="fade-up">
+            <span class="eyebrow">Culinary Artistry</span>
+            <h2 class="section-title mb-0">Seasonal <em>Dining</em> Above Land &amp; Sea</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end" data-aos="fade-up" data-aos-delay="100">
+            <p class="text-muted-soft mb-3">Heirloom garden harvests, day-boat seafood, and rare grower champagnes served beneath warm brass candlelight.</p>
+            <a href="html/dining.html" class="link-editorial">Explore All Venues &amp; Menus <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-up">
+            <a href="html/dining.html#veranda" class="dining-feature-card tall">
+              <img src="images/dining-terrace.jpg" alt="The Veranda Terrace signature fine dining restaurant at twilight" loading="lazy">
+              <div class="dining-card-caption">
+                <span class="dining-card-kicker">Signature Fine Dining · 6:00 PM – 10:30 PM</span>
+                <h3 class="dining-card-title">The Veranda Terrace</h3>
+                <p class="dining-card-text">Seven-course botanical tasting menus framed by glowing brass lanterns and misty valley silhouettes.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row g-4">
+              <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+                <a href="html/dining.html#aurelia" class="dining-feature-card">
+                  <img src="images/dining-coastal.jpg" alt="AURELIA Coastal Pavilion open-air oceanfront seafood dining" loading="lazy">
+                  <div class="dining-card-caption">
+                    <span class="dining-card-kicker">Oceanfront Seafood Grill</span>
+                    <h3 class="dining-card-title">AURELIA Coastal Pavilion</h3>
+                    <p class="dining-card-text">Wood-fired coastal plates and crisp mineral whites perched gently above twilight waters.</p>
+                  </div>
+                </a>
+              </div>
+              <div class="col-sm-6" data-aos="fade-up" data-aos-delay="160">
+                <a href="html/dining.html#lounge" class="dining-feature-card">
+                  <img src="images/dining-lounge.jpg" alt="The Emerald Lounge champagne and botanical cocktail bar" loading="lazy">
+                  <div class="dining-card-caption">
+                    <span class="dining-card-kicker">Champagne Salon</span>
+                    <h3 class="dining-card-title fs-5">The Emerald Lounge</h3>
+                  </div>
+                </a>
+              </div>
+              <div class="col-sm-6" data-aos="fade-up" data-aos-delay="220">
+                <a href="html/dining.html#private" class="dining-feature-card">
+                  <img src="images/dining-private.jpg" alt="Romantic private candlelit dinner beside reflecting pool" loading="lazy">
+                  <div class="dining-card-caption">
+                    <span class="dining-card-kicker">Bespoke Setting</span>
+                    <h3 class="dining-card-title fs-5">Private Starlight Dining</h3>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. Luxury Experiences (Spa, Infinity Pool, Yoga & Adventure)
+         =================================================================== -->
+    <section class="section-pad bg-ivory" id="experiences">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width:680px;" data-aos="fade-up">
+          <span class="eyebrow eyebrow-center">Curated Moments</span>
+          <h2 class="section-title">Wellness, Water &amp; <em>Discovery</em></h2>
+          <p class="section-lead mx-auto">
+            From mineral stone spa baths to sunrise yoga and private coastal yacht charters, every day at VELORA unfolds at your natural pace.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="0">
+            <article class="experience-card">
+              <div class="experience-media">
+                <img src="images/exp-spa.jpg" alt="Velora Spa Sanctuary stone bath and wellness ritual" loading="lazy">
+                <span class="experience-icon"><i class="fa-solid fa-spa"></i></span>
+              </div>
+              <div class="experience-body">
+                <div class="experience-meta">Holistic Wellness</div>
+                <h3 class="experience-title">Spa Sanctuary</h3>
+                <p class="experience-text">Botanical oil massages, river-stone soaking baths, and restorative sound rituals inside private garden pavilions.</p>
+                <a href="html/experiences.html#spa" class="link-editorial mt-auto">Discover <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="90">
+            <article class="experience-card">
+              <div class="experience-media">
+                <img src="images/exp-pool.jpg" alt="Horizon Infinity Pool with ivory loungers and tropical palm deck" loading="lazy">
+                <span class="experience-icon"><i class="fa-solid fa-water-ladder"></i></span>
+              </div>
+              <div class="experience-body">
+                <div class="experience-meta">Signature Leisure</div>
+                <h3 class="experience-title">Infinity Pool</h3>
+                <p class="experience-text">Forty-two meters of mirror-calm dark stone suspended above emerald palms, serviced with chilled towels and linen cabanas.</p>
+                <a href="html/experiences.html#pool" class="link-editorial mt-auto">Discover <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="180">
+            <article class="experience-card">
+              <div class="experience-media">
+                <img src="images/exp-yoga.jpg" alt="Sunrise yoga session inside open-air tropical pavilion" loading="lazy">
+                <span class="experience-icon"><i class="fa-solid fa-leaf"></i></span>
+              </div>
+              <div class="experience-body">
+                <div class="experience-meta">Daily Mindfulness</div>
+                <h3 class="experience-title">Sunrise Yoga</h3>
+                <p class="experience-text">Guided Hatha flow, gentle breathwork, and meditative stillness overlooking misty jungle canopies each morning.</p>
+                <a href="html/experiences.html#yoga" class="link-editorial mt-auto">Discover <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="270">
+            <article class="experience-card">
+              <div class="experience-media">
+                <img src="images/exp-adventure.jpg" alt="Private yacht sailing across turquoise tropical coastal coves" loading="lazy">
+                <span class="experience-icon"><i class="fa-solid fa-compass"></i></span>
+              </div>
+              <div class="experience-body">
+                <div class="experience-meta">Coastal Exploration</div>
+                <h3 class="experience-title">Island Adventure</h3>
+                <p class="experience-text">Private yacht sails to hidden turquoise coves, reef snorkelling, and guided dawn treks to secluded waterfalls.</p>
+                <a href="html/experiences.html#adventure" class="link-editorial mt-auto">Discover <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. Guest Testimonials Carousel (Swiper.js)
+         =================================================================== -->
+    <section class="section-pad testimonials-section" id="testimonials">
+      <div class="container position-relative">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-8" data-aos="fade-up">
+            <span class="eyebrow eyebrow-light">Guest Reflections</span>
+            <h2 class="section-title text-white mb-0">Whispers of <em>Lasting</em> Serenity</h2>
+          </div>
+          <div class="col-lg-4 d-flex justify-content-lg-end gap-2" data-aos="fade-up" data-aos-delay="100">
+            <button type="button" class="swiper-nav-btn testimonials-prev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <button type="button" class="swiper-nav-btn testimonials-next" aria-label="Next testimonial">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="120">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide h-auto">
+              <article class="testimonial-card">
+                <div class="testimonial-quote-mark">&ldquo;</div>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  Velora feels less like a hotel and more like stepping inside a serene living painting. Every lantern at dusk, every quiet morning swim overlooking the emerald ridge, was orchestrally calm.
+                </p>
+                <div class="testimonial-author">
+                  <img src="images/guest-1.jpg" alt="Portrait of guest Camille Laurent" class="testimonial-avatar" loading="lazy">
+                  <div>
+                    <h4 class="testimonial-name">Camille Laurent</h4>
+                    <p class="testimonial-origin">Paris, France &middot; Oceanfront Cliff Suite</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <article class="testimonial-card">
+                <div class="testimonial-quote-mark">&ldquo;</div>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  We have travelled extensively across Asia and the Mediterranean, yet the intuitive warmth of Velora’s team—paired with extraordinary teak-and-stone architecture—truly stands alone.
+                </p>
+                <div class="testimonial-author">
+                  <img src="images/guest-2.jpg" alt="Portrait of guest Jonathan Mercer" class="testimonial-avatar" loading="lazy">
+                  <div>
+                    <h4 class="testimonial-name">Jonathan Mercer</h4>
+                    <p class="testimonial-origin">London, UK &middot; Presidential Lagoon Villa</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <article class="testimonial-card">
+                <div class="testimonial-quote-mark">&ldquo;</div>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  From sunrise yoga above the misty canopy to the unforgettable seven-course tasting menu at The Veranda Terrace, we left feeling restored in a way holidays rarely achieve.
+                </p>
+                <div class="testimonial-author">
+                  <img src="images/guest-3.jpg" alt="Portrait of guest Clara Lindholm" class="testimonial-avatar" loading="lazy">
+                  <div>
+                    <h4 class="testimonial-name">Clara Lindholm</h4>
+                    <p class="testimonial-origin">Stockholm, Sweden &middot; Canopy Pool Villa</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="swiper-slide h-auto">
+              <article class="testimonial-card">
+                <div class="testimonial-quote-mark">&ldquo;</div>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                  Our private candlelit dinner by the reflecting pool was the highlight of our honeymoon. Every detail—down to the chilled vintage champagne—felt deeply personal and effortless.
+                </p>
+                <div class="testimonial-author">
+                  <img src="images/dining-private.jpg" alt="Private starlight dinner table at VELORA" class="testimonial-avatar" loading="lazy">
+                  <div>
+                    <h4 class="testimonial-name">Elena &amp; Marcus Thorne</h4>
+                    <p class="testimonial-origin">Zurich, Switzerland &middot; Penthouse Sky Suite</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="testimonials-pagination swiper-pagination-luxury text-center mt-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         11. Image Gallery Preview
+         =================================================================== -->
+    <section class="section-pad bg-ivory-soft" id="gallery">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-7" data-aos="fade-up">
+            <span class="eyebrow">Visual Journal</span>
+            <h2 class="section-title mb-0">Moments Around <em>VELORA</em></h2>
+          </div>
+          <div class="col-lg-5 text-lg-end" data-aos="fade-up" data-aos-delay="100">
+            <a href="html/gallery.html" class="link-editorial">View Full Gallery <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="row g-3" id="galleryGrid">
+          <div class="col-md-8 gallery-col-item" data-aos="fade-up">
+            <a href="#" class="gallery-item ratio-wide" data-lightbox-src="images/about-aerial.jpg" data-lightbox-title="Emerald Ridge Coastal Sanctuary" data-lightbox-cat="Architecture">
+              <img src="images/about-aerial.jpg" alt="Aerial sunrise view of VELORA cliffside tropical villas" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                <span class="gallery-overlay-kicker">Architecture</span>
+                <h3 class="gallery-overlay-title">Emerald Ridge Coastal Sanctuary</h3>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-4 gallery-col-item" data-aos="fade-up" data-aos-delay="80">
+            <a href="#" class="gallery-item h-100" data-lightbox-src="images/gallery-bathtub.jpg" data-lightbox-title="Freestanding Oceanfront Soaking Tub" data-lightbox-cat="Suites">
+              <img src="images/gallery-bathtub.jpg" alt="Luxury freestanding soaking tub overlooking ocean horizon" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                <span class="gallery-overlay-kicker">Suites</span>
+                <h3 class="gallery-overlay-title">Oceanfront Soaking Tub</h3>
+              </div>
+            </a>
+          </div>
+          <div class="col-sm-6 col-md-4 gallery-col-item" data-aos="fade-up" data-aos-delay="60">
+            <a href="#" class="gallery-item" data-lightbox-src="images/gallery-walkway.jpg" data-lightbox-title="Emerald Palm Oasis" data-lightbox-cat="Sanctuary">
+              <img src="images/gallery-walkway.jpg" alt="Tropical palm oasis reflected in serene water near VELORA" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                <span class="gallery-overlay-kicker">Sanctuary</span>
+                <h3 class="gallery-overlay-title">Emerald Palm Oasis</h3>
+              </div>
+            </a>
+          </div>
+          <div class="col-sm-6 col-md-4 gallery-col-item" data-aos="fade-up" data-aos-delay="140">
+            <a href="#" class="gallery-item" data-lightbox-src="images/dining-dish-1.jpg" data-lightbox-title="Seasonal Coastal Tasting Plate" data-lightbox-cat="Dining">
+              <img src="images/dining-dish-1.jpg" alt="Fine dining gourmet plated coastal seafood course" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                <span class="gallery-overlay-kicker">Dining</span>
+                <h3 class="gallery-overlay-title">Coastal Tasting Plate</h3>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-4 gallery-col-item" data-aos="fade-up" data-aos-delay="220">
+            <a href="#" class="gallery-item" data-lightbox-src="images/exp-sunset.jpg" data-lightbox-title="Golden Hour Infinity Horizon" data-lightbox-cat="Experiences">
+              <img src="images/exp-sunset.jpg" alt="Tropical infinity pool reflecting sunset sky through palm trees" style="object-position:center 72%;" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-zoom-icon"><i class="fa-solid fa-expand"></i></span>
+                <span class="gallery-overlay-kicker">Experiences</span>
+                <h3 class="gallery-overlay-title">Golden Hour Horizon</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         12. Location & Contact Section
+         =================================================================== -->
+    <section class="section-pad bg-ivory" id="contact">
+      <div class="container">
+        <div class="row g-0 shadow-sm" data-aos="fade-up">
+          <div class="col-lg-5">
+            <div class="contact-info-card">
+              <span class="eyebrow eyebrow-light">Location &amp; Concierge</span>
+              <h2 class="section-title text-white mb-3">Find Your Way to <em>Stillness</em></h2>
+              <p class="text-light-soft mb-4">
+                Set sixty minutes north of the international airport along a scenic coastal ridge. Private chauffeur limousine and helicopter transfers are available upon request.
+              </p>
+
+              <div class="contact-detail-row">
+                <span class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <div class="contact-detail-label">Sanctuary Address</div>
+                  <p class="contact-detail-value">14 Emerald Cove Ridge, North Peninsula<br>Ubud Coastal Sanctuary, Bali 80571</p>
+                </div>
+              </div>
+              <div class="contact-detail-row">
+                <span class="contact-detail-icon"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <div class="contact-detail-label">Reservations &amp; Concierge</div>
+                  <p class="contact-detail-value">+62 361 555 0194</p>
+                </div>
+              </div>
+              <div class="contact-detail-row">
+                <span class="contact-detail-icon"><i class="fa-regular fa-envelope"></i></span>
+                <div>
+                  <div class="contact-detail-label">Direct Enquiries</div>
+                  <p class="contact-detail-value">concierge@veloraresort.com</p>
+                </div>
+              </div>
+
+              <div class="mt-4 pt-2 d-flex flex-wrap gap-3">
+                <button type="button" class="btn-luxury btn-luxury-gold" data-open-booking>Book Your Stay</button>
+                <a href="html/contact.html" class="btn-luxury btn-luxury-outline">Send Enquiry</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <iframe
+              class="map-frame"
+              title="VELORA Resort Sanctuary Location Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=115.200%2C-8.550%2C115.320%2C-8.460&amp;layer=mapnik&amp;marker=-8.5069%2C115.2625">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       13. Elegant Footer with Social Media Links
+       ===================================================================== -->
+  <footer class="velora-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a href="index.html" class="velora-brand mb-3">
+            <span class="velora-crest">V</span>
+            <span class="velora-brand-text">
+              <span class="velora-brand-name">VELORA</span>
+              <span class="velora-brand-sub">Where Luxury Meets Tranquillity</span>
+            </span>
+          </a>
+          <p class="mt-3 mb-0" style="font-size:0.92rem;max-width:340px;">
+            An intimate five-star sanctuary of private architectural villas, botanical gastronomy, and restorative coastal stillness.
+          </p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="VELORA on Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="VELORA on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener" aria-label="VELORA on Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="VELORA on YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Sanctuary</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="html/about.html">About Us</a></li>
+            <li><a href="html/rooms.html">Rooms &amp; Suites</a></li>
+            <li><a href="html/dining.html">Dining</a></li>
+            <li><a href="html/experiences.html">Experiences</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h4 class="footer-heading">Discover</h4>
+          <ul class="footer-links">
+            <li><a href="html/gallery.html">Gallery</a></li>
+            <li><a href="html/experiences.html#spa">Spa Sanctuary</a></li>
+            <li><a href="html/dining.html#private">Private Dining</a></li>
+            <li><a href="html/contact.html">Contact &amp; Directions</a></li>
+            <li><a href="#" data-open-booking>Reservations</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Private Journal</h4>
+          <p class="small mb-3">Receive seasonal sanctuary invitations, private culinary evenings, and curated wellness retreats.</p>
+          <form class="js-newsletter-form" novalidate>
+            <div class="newsletter-group">
+              <input type="email" placeholder="Your email address" aria-label="Email address for newsletter" required>
+              <button type="submit">Join</button>
+            </div>
+          </form>
+          <p class="small mt-3 mb-0">
+            <i class="fa-regular fa-clock text-gold me-2"></i>Check-in 3:00 PM &middot; Check-out 12:00 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <div>&copy; 2026 VELORA Resort &amp; Sanctuary. All rights reserved.</div>
+        <div>Crafted for quiet luxury &middot; Five-Star Hospitality Collection</div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Vendor Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Application Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

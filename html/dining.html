@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dining &amp; Culinary | VELORA – Where Luxury Meets Tranquillity</title>
+  <meta name="description" content="Savour botanical fine dining, wood-fired coastal seafood, vintage champagne lounges, and bespoke private starlight dinners at VELORA Resort.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page-prefix="../">
+
+  <header class="velora-navbar">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="../index.html" class="velora-brand"><span class="velora-crest">V</span><span class="velora-brand-text"><span class="velora-brand-name">VELORA</span><span class="velora-brand-sub">Luxury Sanctuary</span></span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="velora-nav-links">
+          <li><a href="../index.html" class="velora-nav-link">Home</a></li>
+          <li><a href="about.html" class="velora-nav-link">About</a></li>
+          <li><a href="rooms.html" class="velora-nav-link">Rooms</a></li>
+          <li><a href="dining.html" class="velora-nav-link active">Dining</a></li>
+          <li><a href="experiences.html" class="velora-nav-link">Experiences</a></li>
+          <li><a href="gallery.html" class="velora-nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="velora-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="d-flex align-items-center gap-2">
+        <button type="button" class="btn-luxury btn-luxury-gold velora-nav-cta velora-nav-desktop-cta" data-open-booking>Book Stay</button>
+        <button type="button" class="velora-toggler" data-bs-toggle="offcanvas" data-bs-target="#veloraMobileNav" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="offcanvas offcanvas-end velora-mobile-menu" tabindex="-1" id="veloraMobileNav">
+    <div class="offcanvas-header">
+      <a href="../index.html" class="velora-brand"><span class="velora-crest">V</span><span class="velora-brand-text"><span class="velora-brand-name">VELORA</span><span class="velora-brand-sub">Where Luxury Meets Tranquillity</span></span></a>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <ul class="velora-mobile-nav">
+        <li><a href="../index.html">Home <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="about.html">About <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="rooms.html">Rooms &amp; Suites <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="dining.html" class="active">Dining <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="experiences.html">Experiences <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="gallery.html">Gallery <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+        <li><a href="contact.html">Contact <i class="fa-solid fa-angle-right fs-6 text-gold"></i></a></li>
+      </ul>
+      <button type="button" class="btn-luxury btn-luxury-gold w-100 mt-4" data-open-booking data-bs-dismiss="offcanvas">Book Your Stay</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <img src="../images/dining-terrace.jpg" alt="The Veranda Terrace restaurant at twilight" class="page-hero-bg">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content">
+        <span class="eyebrow eyebrow-light eyebrow-center">Gastronomy</span>
+        <h1 class="page-hero-title">Crafted From <em>Harvest</em> to Horizon</h1>
+        <p class="text-light-soft mb-0">Seasonal kitchens guided by organic ridge gardens, sustainable coastal fisheries, and curated cellars.</p>
+        <div class="page-breadcrumb">
+          <a href="../index.html">Home</a> <span class="sep">/</span> <span>Dining</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue 1 -->
+    <section class="section-pad bg-ivory-soft" id="veranda">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <img src="../images/dining-terrace.jpg" alt="The Veranda Terrace fine dining interior" class="w-100 shadow-sm" style="aspect-ratio:4/3;object-fit:cover;">
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="eyebrow">Signature Fine Dining</span>
+            <h2 class="section-title">The Veranda <em>Terrace</em></h2>
+            <p class="text-muted-soft mb-3">Suspended above our emerald valley and lit solely by brass lanterns at dusk, The Veranda presents an intimate seven-course tasting progression rooted in island botanicals and coastal craftsmanship.</p>
+            <div class="room-specs mb-4">
+              <span><i class="fa-regular fa-clock"></i> Dinner: 6:00 PM – 10:30 PM</span>
+              <span><i class="fa-solid fa-wine-glass"></i> Sommelier Pairing Available</span>
+              <span><i class="fa-solid fa-shirt"></i> Resort Elegant</span>
+            </div>
+            <a href="contact.html" class="btn-luxury btn-luxury-forest">Reserve a Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue 2 -->
+    <section class="section-pad bg-ivory" id="aurelia">
+      <div class="container">
+        <div class="row g-5 align-items-center flex-lg-row-reverse">
+          <div class="col-lg-6" data-aos="fade-left">
+            <img src="../images/dining-coastal.jpg" alt="AURELIA Coastal Pavilion overlooking calm evening ocean" class="w-100 shadow-sm" style="aspect-ratio:4/3;object-fit:cover;">
+          </div>
+          <div class="col-lg-6" data-aos="fade-right">
+            <span class="eyebrow">Oceanfront Seafood Grill</span>
+            <h2 class="section-title"><em>AURELIA</em> Coastal Pavilion</h2>
+            <p class="text-muted-soft mb-3">Steps from the limestone shoreline, Aurelia celebrates wood-fired sea bass, charred island citrus, hand-rolled coastal pastas, and chilled mineral wines beneath warm timber eaves.</p>
+            <div class="room-specs mb-4">
+              <span><i class="fa-regular fa-clock"></i> Lunch &amp; Dinner: 12:00 PM – 9:30 PM</span>
+              <span><i class="fa-solid fa-fish"></i> Daily Day-Boat Catch</span>
+            </div>
+            <a href="contact.html" class="btn-luxury btn-luxury-outline-dark">Enquire About Seating</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Tasting Highlights -->
+    <section class="section-pad bg-forest">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5" data-aos="fade-right">
+            <span class="eyebrow eyebrow-light">Chef’s Highlights</span>
+            <h2 class="section-title text-white">Evening <em>Tasting</em> Notes</h2>
+            <p class="text-light-soft mb-4">Menus evolve weekly with the morning boat landing and estate harvest. Vegetarian and dietary bespoke pairings are gladly prepared upon request.</p>
+            <img src="../images/dining-dish-1.jpg" alt="Plated fine dining coastal seafood dish" class="w-100 shadow" style="aspect-ratio:4/3;object-fit:cover;">
+          </div>
+          <div class="col-lg-7" data-aos="fade-left">
+            <div class="menu-item-row">
+              <div><h4 class="menu-item-name">Pan-Seared Reef Sea Bass</h4><p class="menu-item-desc">Saffron-champagne velouté, charred baby fennel, wild sea herbs</p></div>
+              <span class="menu-item-price">₹3,950</span>
+            </div>
+            <div class="menu-item-row">
+              <div><h4 class="menu-item-name">Smoked Heirloom Tomato &amp; Burrata</h4><p class="menu-item-desc">Garden basil oil, toasted pine nut crumble, aged white balsamic</p></div>
+              <span class="menu-item-price">₹2,250</span>
+            </div>
+            <div class="menu-item-row">
+              <div><h4 class="menu-item-name">Char-Grilled Spiny Lobster Tail</h4><p class="menu-item-desc">Lemongrass brown butter, crisp shallot, emerald herb emulsion</p></div>
+              <span class="menu-item-price">₹5,650</span>
+            </div>
+            <div class="menu-item-row">
+              <div><h4 class="menu-item-name">Slow-Braised Wagyu Short Rib</h4><p class="menu-item-desc">Truffle parsnip silk, roasted forest mushrooms, port jus</p></div>
+              <span class="menu-item-price">₹5,200</span>
+            </div>
+            <div class="menu-item-row border-0">
+              <div><h4 class="menu-item-name">Single-Estate Cacao &amp; Gold Leaf Tart</h4><p class="menu-item-desc">Salted palm caramel, vanilla bean gelato, espresso crisp</p></div>
+              <span class="menu-item-price">₹1,950</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lounge & Private Dining -->
+    <section class="section-pad bg-ivory-soft">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6" id="lounge" data-aos="fade-up">
+            <div class="bg-white-pure h-100 shadow-sm">
+              <img src="../images/dining-lounge.jpg" alt="The Emerald Lounge green marble champagne bar" class="w-100" style="aspect-ratio:16/10;object-fit:cover;">
+              <div class="p-4 p-lg-5">
+                <span class="eyebrow">Champagne &amp; Botanical Bar</span>
+                <h3 class="fs-2 mb-3">The Emerald Lounge</h3>
+                <p class="text-muted-soft mb-3">Wrapped in deep emerald marble and glowing backlit brass, our evening salon offers rare grower champagnes, smoked botanical martinis, and live acoustic jazz nightly.</p>
+                <span class="small text-uppercase fw-bold text-gold" style="letter-spacing:0.16em;">Open Daily · 3:00 PM – Midnight</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" id="private" data-aos="fade-up" data-aos-delay="120">
+            <div class="bg-white-pure h-100 shadow-sm">
+              <img src="../images/dining-private.jpg" alt="Romantic candlelit private dinner beside reflecting pool" class="w-100" style="aspect-ratio:16/10;object-fit:cover;">
+              <div class="p-4 p-lg-5">
+                <span class="eyebrow">Bespoke Celebrations</span>
+                <h3 class="fs-2 mb-3">Private Starlight Dining</h3>
+                <p class="text-muted-soft mb-3">Celebrate anniversaries, proposals, or quiet gatherings beside our lantern-lined water court with a dedicated chef, custom menu, and sommelier service.</p>
+                <button type="button" class="link-editorial bg-transparent border-0 p-0 pb-1" data-open-booking>Enquire With Concierge <i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Morning Table -->
+    <section class="section-pad bg-ivory">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <img src="../images/dining-dish-2.jpg" alt="Artisan breakfast spread with croissants, coffee and tropical fruit" class="w-100 shadow-sm" style="aspect-ratio:4/3;object-fit:cover;">
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="eyebrow">Slow Mornings</span>
+            <h2 class="section-title">The <em>Morning</em> Ritual</h2>
+            <p class="text-muted-soft mb-4">Complimentary for every guest: warm laminated pastries, cold-pressed orchard elixirs, tropical fruit platters, and single-origin highland pour-over coffee served on your private terrace or floating across your plunge pool.</p>
+            <a href="rooms.html" class="btn-luxury btn-luxury-outline-dark">Explore Villas With Pools</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="velora-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a href="../index.html" class="velora-brand mb-3"><span class="velora-crest">V</span><span class="velora-brand-text"><span class="velora-brand-name">VELORA</span><span class="velora-brand-sub">Where Luxury Meets Tranquillity</span></span></a>
+          <p class="mt-3 mb-0 small" style="max-width:340px;">An intimate five-star sanctuary of private architectural villas, botanical gastronomy, and restorative coastal stillness.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2"><h4 class="footer-heading">Sanctuary</h4><ul class="footer-links"><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="rooms.html">Rooms &amp; Suites</a></li><li><a href="dining.html">Dining</a></li><li><a href="experiences.html">Experiences</a></li></ul></div>
+        <div class="col-6 col-md-4 col-lg-2"><h4 class="footer-heading">Discover</h4><ul class="footer-links"><li><a href="gallery.html">Gallery</a></li><li><a href="experiences.html#spa">Spa Sanctuary</a></li><li><a href="dining.html#private">Private Dining</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div class="col-md-4 col-lg-4"><h4 class="footer-heading">Private Journal</h4><p class="small mb-3">Seasonal sanctuary invitations and curated wellness retreats.</p><form class="js-newsletter-form" novalidate><div class="newsletter-group"><input type="email" placeholder="Your email address" required><button type="submit">Join</button></div></form></div>
+      </div>
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2"><div>&copy; 2026 VELORA Resort &amp; Sanctuary. All rights reserved.</div><div>Five-Star Hospitality Collection</div></div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
